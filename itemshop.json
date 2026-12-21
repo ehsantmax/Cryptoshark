@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "itemname": "Wireless Mouse",
+    "quantity": 24,
+    "price": 18.99,
+    "selected": false
+  },
+  {
+    "id": 2,
+    "itemname": "Mechanical Keyboard",
+    "quantity": 12,
+    "price": 74.99,
+    "selected": false
+  },
+  {
+    "id": 3,
+    "itemname": "USB-C Cable",
+    "quantity": 48,
+    "price": 9.99,
+    "selected": false
+  },
+  {
+    "id": 4,
+    "itemname": "Laptop Stand",
+    "quantity": 15,
+    "price": 32.5,
+    "selected": false
+  },
+  {
+    "id": 5,
+    "itemname": "Webcam HD",
+    "quantity": 18,
+    "price": 45.99,
+    "selected": false
+  },
+  {
+    "id": 6,
+    "itemname": "Bluetooth Speaker",
+    "quantity": 21,
+    "price": 39.99,
+    "selected": false
+  },
+  {
+    "id": 7,
+    "itemname": "Wireless Headphones",
+    "quantity": 9,
+    "price": 89.99,
+    "selected": false
+  },
+  {
+    "id": 8,
+    "itemname": "Phone Holder",
+    "quantity": 35,
+    "price": 14.5,
+    "selected": false
+  },
+  {
+    "id": 9,
+    "itemname": "Power Bank 20000mAh",
+    "quantity": 16,
+    "price": 29.99,
+    "selected": false
+  },
+  {
+    "id": 10,
+    "itemname": "Smart LED Bulb",
+    "quantity": 27,
+    "price": 16.99,
+    "selected": false
+  },
+  {
+    "id": 11,
+    "itemname": "Gaming Mouse Pad",
+    "quantity": 31,
+    "price": 21.99,
+    "selected": false
+  },
+  {
+    "id": 12,
+    "itemname": "HDMI Cable",
+    "quantity": 42,
+    "price": 11.99,
+    "selected": false
+  },
+  {
+    "id": 13,
+    "itemname": "Portable SSD 500GB",
+    "quantity": 8,
+    "price": 69.99,
+    "selected": false
+  },
+  {
+    "id": 14,
+    "itemname": "USB Flash Drive 128GB",
+    "quantity": 25,
+    "price": 17.99,
+    "selected": false
+  },
+  {
+    "id": 15,
+    "itemname": "Desk Lamp",
+    "quantity": 19,
+    "price": 27.5,
+    "selected": false
+  },
+  {
+    "id": 16,
+    "itemname": "Smart Watch",
+    "quantity": 11,
+    "price": 119.99,
+    "selected": false
+  },
+  {
+    "id": 17,
+    "itemname": "Phone Charger",
+    "quantity": 37,
+    "price": 15.99,
+    "selected": false
+  },
+  {
+    "id": 18,
+    "itemname": "Laptop Backpack",
+    "quantity": 14,
+    "price": 54.99,
+    "selected": false
+  },
+  {
+    "id": 19,
+    "itemname": "Wireless Earbuds",
+    "quantity": 22,
+    "price": 64.99,
+    "selected": false
+  },
+  {
+    "id": 20,
+    "itemname": "Monitor Stand",
+    "quantity": 13,
+    "price": 41.99,
+    "selected": false
+  },
+  {
+    "id": 21,
+    "itemname": "Gaming Controller",
+    "quantity": 10,
+    "price": 49.99,
+    "selected": false
+  },
+  {
+    "id": 22,
+    "itemname": "Ethernet Cable",
+    "quantity": 55,
+    "price": 7.99,
+    "selected": false
+  },
+  {
+    "id": 23,
+    "itemname": "Desk Organizer",
+    "quantity": 29,
+    "price": 13.99,
+    "selected": false
+  },
+  {
+    "id": 24,
+    "itemname": "Noise Cancelling Headphones",
+    "quantity": 7,
+    "price": 149.99,
+    "selected": false
+  },
+  {
+    "id": 25,
+    "itemname": "Tablet Stand",
+    "quantity": 18,
+    "price": 24.99,
+    "selected": false
+  },
+  {
+    "id": 26,
+    "itemname": "Bluetooth Adapter",
+    "quantity": 33,
+    "price": 12.99,
+    "selected": false
+  },
+  {
+    "id": 27,
+    "itemname": "Smart LED Strip",
+    "quantity": 20,
+    "price": 22.99,
+    "selected": false
+  },
+  {
+    "id": 28,
+    "itemname": "Microphone USB",
+    "quantity": 9,
+    "price": 79.99,
+    "selected": false
+  },
+  {
+    "id": 29,
+    "itemname": "Gaming Keyboard",
+    "quantity": 14,
+    "price": 84.99,
+    "selected": false
+  },
+  {
+    "id": 30,
+    "itemname": "Laptop Cooling Pad",
+    "quantity": 17,
+    "price": 28.99,
+    "selected": false
+  },
+  {
+    "id": 31,
+    "itemname": "Wireless Charger",
+    "quantity": 26,
+    "price": 19.99,
+    "selected": false
+  },
+  {
+    "id": 32,
+    "itemname": "Smart Plug",
+    "quantity": 30,
+    "price": 18.49,
+    "selected": false
+  },
+  {
+    "id": 33,
+    "itemname": "External Hard Drive 1TB",
+    "quantity": 6,
+    "price": 59.99,
+    "selected": false
+  },
+  {
+    "id": 34,
+    "itemname": "Phone Tripod",
+    "quantity": 23,
+    "price": 26.99,
+    "selected": false
+  },
+  {
+    "id": 35,
+    "itemname": "Cable Management Kit",
+    "quantity": 44,
+    "price": 10.99,
+    "selected": false
+  },
+  {
+    "id": 36,
+    "itemname": "Portable Monitor",
+    "quantity": 8,
+    "price": 189.99,
+    "selected": false
+  },
+  {
+    "id": 37,
+    "itemname": "RGB Desk Light",
+    "quantity": 16,
+    "price": 34.99,
+    "selected": false
+  },
+  {
+    "id": 38,
+    "itemname": "USB Hub",
+    "quantity": 28,
+    "price": 23.99,
+    "selected": false
+  },
+  {
+    "id": 39,
+    "itemname": "Smart Door Sensor",
+    "quantity": 13,
+    "price": 31.99,
+    "selected": false
+  },
+  {
+    "id": 40,
+    "itemname": "Mini Projector",
+    "quantity": 5,
+    "price": 159.99,
+    "selected": false
+  },
+  {
+    "id": 41,
+    "itemname": "Laptop Sleeve",
+    "quantity": 32,
+    "price": 22.49,
+    "selected": false
+  },
+  {
+    "id": 42,
+    "itemname": "Gaming Headset",
+    "quantity": 15,
+    "price": 59.99,
+    "selected": false
+  },
+  {
+    "id": 43,
+    "itemname": "Smart Light Switch",
+    "quantity": 18,
+    "price": 35.99,
+    "selected": false
+  },
+  {
+    "id": 44,
+    "itemname": "USB-C Docking Station",
+    "quantity": 7,
+    "price": 109.99,
+    "selected": false
+  },
+  {
+    "id": 45,
+    "itemname": "Mechanical Numpad",
+    "quantity": 11,
+    "price": 39.99,
+    "selected": false
+  },
+  {
+    "id": 46,
+    "itemname": "Screen Cleaning Kit",
+    "quantity": 40,
+    "price": 8.99,
+    "selected": false
+  },
+  {
+    "id": 47,
+    "itemname": "Smart Fitness Band",
+    "quantity": 12,
+    "price": 44.99,
+    "selected": false
+  },
+  {
+    "id": 48,
+    "itemname": "Wireless Presenter",
+    "quantity": 19,
+    "price": 25.99,
+    "selected": false
+  },
+  {
+    "id": 49,
+    "itemname": "USB Desk Fan",
+    "quantity": 27,
+    "price": 16.49,
+    "selected": false
+  },
+  {
+    "id": 50,
+    "itemname": "Mini Bluetooth Keyboard",
+    "quantity": 14,
+    "price": 34.99,
+    "selected": false
+  }
+]

@@ -1,0 +1,309 @@
+/* =========================================================
+   DARK THEME
+   Design Token System
+   ========================================================= */
+
+[data-theme="dark"] {
+    /* =====================================================
+       PRIMARY COLOR
+       ===================================================== */
+
+    --primary-h: 250;
+    --primary-s: 85%;
+    --primary-l: 65%;
+
+    /* Primary Scale */
+    --primary-50: hsl(var(--primary-h), var(--primary-s), 96%);
+    --primary-100: hsl(var(--primary-h), var(--primary-s), 91%);
+    --primary-200: hsl(var(--primary-h), var(--primary-s), 83%);
+    --primary-300: hsl(var(--primary-h), var(--primary-s), 75%);
+    --primary-400: hsl(var(--primary-h), var(--primary-s), 69%);
+    --primary-500: hsl(var(--primary-h), var(--primary-s), 62%);
+    --primary-600: hsl(var(--primary-h), var(--primary-s), 55%);
+    --primary-700: hsl(var(--primary-h), var(--primary-s), 46%);
+    --primary-800: hsl(var(--primary-h), var(--primary-s), 36%);
+    --primary-900: hsl(var(--primary-h), var(--primary-s), 25%);
+
+
+    /* =====================================================
+       BACKGROUND SYSTEM
+       ===================================================== */
+
+    --bg-body: hsl(220, 5%, 7%);
+    --bg-app: hsl(220, 5%, 9%);
+
+    --bg-surface-1: hsl(220, 5%, 11%);
+    --bg-surface-2: hsl(220, 5%, 14%);
+    --bg-surface-3: hsl(220, 5%, 17%);
+    --bg-surface-4: hsl(220, 5%, 21%);
+
+    --bg-elevated: hsl(230, 18%, 15%);
+    --bg-overlay: hsla(230, 25%, 5%, 0.75);
+
+    --bg-hover: hsl(230, 17%, 18%);
+    --bg-active: hsl(230, 16%, 22%);
+    --bg-selected: hsla(var(--primary-h),
+            var(--primary-s),
+            var(--primary-l),
+            0.12);
+
+
+    /* =====================================================
+       TEXT SYSTEM
+       ===================================================== */
+
+    --text-primary: hsl(0, 0%, 97%);
+    --text-secondary: hsl(0, 0%, 74%);
+    --text-tertiary: hsl(0, 0%, 56%);
+    --text-muted: hsl(220, 10%, 43%);
+    --text-disabled: hsl(220, 8%, 30%);
+
+    --text-on-primary: hsl(var(--primary-h),
+            35%,
+            98%);
+
+    --text-link: var(--primary-400);
+    --text-link-hover: var(--primary-300);
+
+
+    /* =====================================================
+       BORDER SYSTEM
+       ===================================================== */
+
+    --border-subtle: hsla(220, 20%, 100%, 0.06);
+    --border-default: hsla(220, 20%, 100%, 0.10);
+    --border-strong: hsla(220, 20%, 100%, 0.16);
+
+    --border-hover: hsla(220, 20%, 100%, 0.23);
+    --border-focus: var(--primary-500);
+
+    --border-primary-subtle: hsla(var(--primary-h),
+            var(--primary-s),
+            var(--primary-l),
+            0.25);
+
+    --border-primary: var(--primary-500);
+    --border-primary-strong: var(--primary-400);
+
+
+    /* =====================================================
+       BUTTON SYSTEM
+       ===================================================== */
+
+    --button-primary-bg: var(--primary-600);
+    --button-primary-hover: var(--primary-500);
+    --button-primary-active: var(--primary-700);
+
+    --button-primary-text: var(--text-on-primary);
+
+    --button-secondary-bg: var(--bg-surface-3);
+    --button-secondary-hover: var(--bg-surface-4);
+    --button-secondary-active: var(--bg-active);
+
+    --button-secondary-text: var(--text-primary);
+
+    --button-ghost-hover: hsla(var(--primary-h),
+            var(--primary-s),
+            var(--primary-l),
+            0.10);
+
+
+    /* =====================================================
+       INPUT SYSTEM
+       ===================================================== */
+
+    --input-bg: hsl(230, 19%, 10%);
+    --input-bg-hover: hsl(230, 18%, 13%);
+    --input-bg-focus: hsl(230, 18%, 14%);
+
+    --input-border: var(--border-default);
+    --input-border-hover: var(--border-hover);
+    --input-border-focus: var(--primary-500);
+
+    --input-placeholder: var(--text-muted);
+    --input-text: var(--text-primary);
+
+    --input-focus-ring: hsla(var(--primary-h),
+            var(--primary-s),
+            var(--primary-l),
+            0.25);
+
+
+    /* =====================================================
+       CARD SYSTEM
+       ===================================================== */
+
+    --card-bg: var(--bg-surface-1);
+    --card-bg-hover: var(--bg-surface-2);
+    --card-border: var(--border-subtle);
+
+    --card-shadow:
+        0 10px 30px hsla(230, 40%, 3%, 0.35);
+
+    --card-shadow-hover:
+        0 18px 45px hsla(230, 40%, 3%, 0.50);
+
+
+    /* =====================================================
+       PRIMARY GLOW SYSTEM
+       ===================================================== */
+
+    --glow-primary-soft:
+        0 0 25px hsla(var(--primary-h),
+            var(--primary-s),
+            var(--primary-l),
+            0.15);
+
+    --glow-primary:
+        0 0 35px hsla(var(--primary-h),
+            var(--primary-s),
+            var(--primary-l),
+            0.25);
+
+    --glow-primary-strong:
+        0 0 50px hsla(var(--primary-h),
+            var(--primary-s),
+            var(--primary-l),
+            0.40);
+
+
+    /* =====================================================
+       STATUS COLORS
+       ===================================================== */
+
+    --success: hsl(145, 65%, 48%);
+    --success-bg: hsla(145, 65%, 48%, 0.12);
+    --success-border: hsla(145, 65%, 48%, 0.30);
+
+    --warning: hsl(40, 95%, 58%);
+    --warning-bg: hsla(40, 95%, 58%, 0.12);
+    --warning-border: hsla(40, 95%, 58%, 0.30);
+
+    --danger: hsl(0, 75%, 60%);
+    --danger-bg: hsla(0, 75%, 60%, 0.12);
+    --danger-border: hsla(0, 75%, 60%, 0.30);
+
+    --info: hsl(200, 85%, 60%);
+    --info-bg: hsla(200, 85%, 60%, 0.12);
+    --info-border: hsla(200, 85%, 60%, 0.30);
+
+
+    /* =====================================================
+       ICON SYSTEM
+       ===================================================== */
+
+    --icon-primary: var(--text-primary);
+    --icon-secondary: var(--text-secondary);
+    --icon-muted: var(--text-muted);
+
+    --icon-accent: var(--primary-400);
+    --icon-accent-hover: var(--primary-300);
+
+
+    /* =====================================================
+       NAVIGATION
+       ===================================================== */
+
+    --nav-bg: hsl(230, 20%, 8%);
+    --nav-border: var(--border-subtle);
+
+    --nav-item-text: var(--text-secondary);
+    --nav-item-hover-bg: var(--bg-surface-2);
+    --nav-item-hover-text: var(--text-primary);
+
+    --nav-item-active-bg: hsla(var(--primary-h),
+            var(--primary-s),
+            var(--primary-l),
+            0.13);
+
+    --nav-item-active-text: var(--primary-300);
+
+
+    /* =====================================================
+       MODAL / DROPDOWN / POPOVER
+       ===================================================== */
+
+    --modal-bg: hsl(230, 19%, 12%);
+    --modal-border: var(--border-default);
+    --modal-overlay: hsla(230, 25%, 3%, 0.78);
+
+    --dropdown-bg: var(--bg-surface-2);
+    --dropdown-border: var(--border-default);
+
+    --dropdown-item-hover: var(--bg-surface-3);
+    --dropdown-item-active: var(--bg-selected);
+
+
+    /* =====================================================
+       TOOLTIP
+       ===================================================== */
+
+    --tooltip-bg: hsl(230, 15%, 22%);
+    --tooltip-text: var(--text-primary);
+
+
+    /* =====================================================
+       SELECTION
+       ===================================================== */
+
+    --selection-bg: hsla(var(--primary-h),
+            var(--primary-s),
+            var(--primary-l),
+            0.35);
+
+    --selection-text: var(--text-primary);
+
+
+    /* =====================================================
+       SCROLLBAR
+       ===================================================== */
+
+    --scrollbar-track: var(--bg-app);
+    --scrollbar-thumb: hsl(230, 14%, 25%);
+    --scrollbar-thumb-hover: var(--primary-700);
+
+
+    /* =====================================================
+       RADIUS
+       ===================================================== */
+
+    --radius-xs: 4px;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --radius-xl: 20px;
+    --radius-2xl: 28px;
+    --radius-full: 999px;
+
+
+    /* =====================================================
+       SHADOWS
+       ===================================================== */
+
+    --shadow-xs:
+        0 1px 2px rgba(0, 0, 0, .45);
+
+    --shadow-sm:
+        0 4px 10px rgba(0, 0, 0, .45);
+
+    --shadow-md:
+        0 10px 25px rgba(0, 0, 0, .45);
+
+    --shadow-lg:
+        0 20px 50px rgba(0, 0, 0, .45);
+
+    --shadow-xl:
+        0 30px 80px rgba(0, 0, 0, .45);
+
+
+    /* =====================================================
+       TRANSITIONS
+       ===================================================== */
+
+    --duration-fast: 120ms;
+    --duration-normal: 220ms;
+    --duration-slow: 350ms;
+
+    --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+    --ease-emphasized: cubic-bezier(0.2, 0, 0, 1.2);
+}
