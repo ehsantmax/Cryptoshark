@@ -10,16 +10,10 @@ import ArrowIcon from "@/assets/icons/arrowIcon";
 import NewsCard from "@/components/ui/newsCard/NewsCard";
 import { useSelector } from "react-redux";
 import { themeChanger } from "@/utils/themeChanger";
+import { PaginationElement } from "@/components/ui/pagination/pagination";
 
-export default function Home({ cryptos, news }) {
-  const [renderRange, setRenderRange] = useState(19);
+export default function Home({ cryptos, news, currentPage }) {
   const setting = useSelector((state) => state.setting);
-
-  const renderRangeHadnler = () => {
-    if (cryptos.length > renderRange) {
-      setRenderRange((prev) => prev + 10);
-    }
-  };
 
   const backToUp = () => {
     scrollTo(0, 0);
@@ -42,7 +36,7 @@ export default function Home({ cryptos, news }) {
         <div className="w-full p-3.5 rounded-3xl bg-(--card-bg) border border-(--card-border) flex flex-col gap-4">
           <div className="p-2.5 rounded-xl bg-(--card-bg) border border-(--border-default)">
             <TableField>
-              {cryptos?.slice(0, renderRange).map((item) => (
+              {cryptos.map((item) => (
                 <TableRow
                   key={item.id}
                   className="transition-all hover:bg-(--card-bg-hover) active:scale-95"
@@ -91,15 +85,9 @@ export default function Home({ cryptos, news }) {
                 </TableRow>
               ))}
             </TableField>
-            {cryptos.length > renderRange ? (
-              <div className="w-full p-2.5 flex justify-center items-center">
-                <Button
-                  icon={<DotIcon />}
-                  content={"more"}
-                  event={{ onClick: renderRangeHadnler }}
-                />
-              </div>
-            ) : null}
+            <div className="w-full p-2.5 flex justify-center items-center">
+              <PaginationElement pages={10} currentPage={currentPage} />
+            </div>
           </div>
         </div>
       </section>

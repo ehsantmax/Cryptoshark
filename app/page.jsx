@@ -10,8 +10,16 @@ const CB_NEWS_URL =
 const CB_NEWS_KEY_HEADER = "X-API-Key";
 
 // tool function
-async function getData(url, headerContent, apiKey, cache) {
-  const res = await fetch(url, {
+async function getData(url, headerContent, apiKey, cache, page) {
+  let mainUrl = null;
+
+  if (url.search("coingecko") !== -1) {
+    const filteredURL = new URL(url);
+    filteredURL.searchParams.set("page", page);
+    mainUrl = filteredURL.toString();
+  }
+
+  const res = await fetch(mainUrl ?? url, {
     headers: {
       [headerContent]: apiKey,
     },
@@ -25,13 +33,17 @@ async function getData(url, headerContent, apiKey, cache) {
   return res.json();
 }
 
-export default async function HomePage() {
+export default async function HomePage({ searchParams }) {
+  const param = await searchParams;
+  console.log(param.page);
+
   const [cryptoRes, newsRes] = await Promise.all([
     getData(
       COINGECKO_MARKET_URL,
       COINGECKO_KEY_HEADER,
       process.env.NEXT_PUBLIC_COINGECKO_API_KEY,
       "force-cache",
+      param.page || "1",
     ),
     getData(
       CB_NEWS_URL,
@@ -46,7 +58,7 @@ export default async function HomePage() {
   return (
     <>
       <Header />
-      <Home cryptos={cryptoRes} news={newsRes} />
+      <Home cryptos={cryptoRes} news={newsRes} currentPage={param.page} />
     </>
   );
 }

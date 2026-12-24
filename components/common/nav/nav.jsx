@@ -10,10 +10,12 @@ import { useState, useEffect, useRef } from "react";
 
 const links = [
   {
+    id: 1,
     content: <Home_Icon />,
     path: "/",
   },
   {
+    id: 2,
     content: <StarFill_Icon />,
     path: "/favorite",
   },
@@ -44,6 +46,7 @@ export default function Nav() {
       >
         {links.map((item) => (
           <Button
+            key={item.id}
             className={`rounded-full bg-(--button-secondary-bg) ${currentPath == item.path ? `border-(--primary-400)` : `border-(--border-default)`} ${currentPath == item.path ? `text-(--primary-400)` : `text-(--text-primary)`}  hover:text-(--button-secondary-text) hover:bg-(--button-secondary-hover) active:bg-(--button-secondary-active) `}
           >
             <Link

@@ -8,6 +8,7 @@ export default async function FavoritePage() {
   const supabase = createClient(cookieStore);
 
   let { data, error } = await supabase.from("Favorite_Cryptos").select("*");
+  console.log(error);
 
   const favoriteCoins = await fetchFavoriteCoins(
     data.map((coin) => coin.crypto_id),
