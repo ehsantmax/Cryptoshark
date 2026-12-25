@@ -3,17 +3,23 @@ import { TableRow, TableCell } from "@/components/ui/table";
 import TableField from "@/components/ui/tablefield/tablefield";
 import Image from "next/image";
 import Link from "next/link";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
 import Button from "@/components/ui/button/button";
-import DotIcon from "@/assets/icons/dotIcon";
 import ArrowIcon from "@/assets/icons/arrowIcon";
 import NewsCard from "@/components/ui/newsCard/NewsCard";
 import { useSelector } from "react-redux";
 import { themeChanger } from "@/utils/themeChanger";
 import { PaginationElement } from "@/components/ui/pagination/pagination";
+import CryptoFilter from "@/components/ui/filter/cryptoFilter";
+import { DEFAULT_FILTERS, filterCoins } from "@/utils/filter";
 
 export default function Home({ cryptos, news, currentPage }) {
   const setting = useSelector((state) => state.setting);
+  const [filters, setFilters] = useState(DEFAULT_FILTERS);
+  const visible = useMemo(
+    () => filterCoins(cryptos, filters),
+    [cryptos, filters],
+  );
 
   const backToUp = () => {
     scrollTo(0, 0);
@@ -34,17 +40,26 @@ export default function Home({ cryptos, news, currentPage }) {
           </p>
         </div>
         <div className="w-full p-3.5 rounded-3xl bg-(--card-bg) border border-(--card-border) flex flex-col gap-4">
+          <div>
+            <CryptoFilter
+              coins={cryptos}
+              value={filters}
+              onChange={setFilters}
+            />
+          </div>
           <div className="p-2.5 rounded-xl bg-(--card-bg) border border-(--border-default)">
             <TableField>
-              {cryptos.map((item) => (
+              {visible.map((crypto) => (
                 <TableRow
-                  key={item.id}
+                  key={crypto.id}
                   className="transition-all hover:bg-(--card-bg-hover) active:scale-95"
                 >
-                  <TableCell className="p-4">#{item.market_cap_rank}</TableCell>
+                  <TableCell className="p-4">
+                    #{crypto.market_cap_rank}
+                  </TableCell>
                   <TableCell className="font-medium p-4 flex gap-1">
                     <Image
-                      src={item.image}
+                      src={crypto.image}
                       width={20}
                       height={20}
                       alt="logo not loaded"
@@ -52,15 +67,15 @@ export default function Home({ cryptos, news, currentPage }) {
                     <Link
                       className="no-underline text-(--text-primary)"
                       href="/review-coin/[coinid]"
-                      as={`review-coin/${item.id}`}
+                      as={`review-coin/${crypto.id}`}
                     >
-                      {item.name.split(" ").slice(0, 2).join(" ")}
+                      {crypto.name.split(" ").slice(0, 2).join(" ")}
                     </Link>
                   </TableCell>
-                  <TableCell className="p-4">${item.current_price}</TableCell>
+                  <TableCell className="p-4">${crypto.current_price}</TableCell>
                   <TableCell
                     className={`${
-                      String(item.price_change_percentage_24h).startsWith("-")
+                      String(crypto.price_change_percentage_24h).startsWith("-")
                         ? `text-red-500`
                         : `text-green-500`
                     } p-4`}
@@ -68,18 +83,18 @@ export default function Home({ cryptos, news, currentPage }) {
                     <Link
                       className="no-underline"
                       href="/review-coin/[coinid]"
-                      as={`review-coin/${item.id}`}
+                      as={`review-coin/${crypto.id}`}
                     >
-                      {item.price_change_percentage_24h}%
+                      {crypto.price_change_percentage_24h}%
                     </Link>
                   </TableCell>
                   <TableCell className="text-right p-4">
                     <Link
                       className="no-underline text-(--text-primary)"
                       href="/review-coin/[coinid]"
-                      as={`review-coin/${item.id}`}
+                      as={`review-coin/${crypto.id}`}
                     >
-                      {"$" + item.market_cap.toLocaleString("en-US")}
+                      {"$" + crypto.market_cap.toLocaleString("en-US")}
                     </Link>
                   </TableCell>
                 </TableRow>

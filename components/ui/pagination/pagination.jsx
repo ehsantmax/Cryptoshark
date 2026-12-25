@@ -8,8 +8,6 @@ import {
   PaginationPrevious,
 } from "@/components/ui/pagination";
 import { useRouter, useSearchParams } from "next/navigation";
-import { useState, useEffect } from "react";
-
 const itemStyle =
   "bg-(--button-secondary-bg) hover:bg-(--button-secondary-hover) text-(--button-secondary-text)";
 
