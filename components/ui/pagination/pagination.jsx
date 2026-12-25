@@ -38,7 +38,7 @@ export function PaginationElement({ pages, currentPage }) {
       return;
     }
 
-    params.set("page", "1");
+    params.set("page", "2");
     router.push(`/?${params.toString()}`);
   };
 

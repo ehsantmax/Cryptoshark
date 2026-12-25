@@ -12,6 +12,8 @@ import { themeChanger } from "@/utils/themeChanger";
 import { PaginationElement } from "@/components/ui/pagination/pagination";
 import CryptoFilter from "@/components/ui/filter/cryptoFilter";
 import { DEFAULT_FILTERS, filterCoins } from "@/utils/filter";
+import glassCryptoCoins from "@/assets/webp/glass-crypto-coins.webp";
+import { GithubIcon } from "@/assets/icons/brandIcons";
 
 export default function Home({ cryptos, news, currentPage }) {
   const setting = useSelector((state) => state.setting);
@@ -123,10 +125,28 @@ export default function Home({ cryptos, news, currentPage }) {
             breaking stories shaping the cryptocurrency world.
           </p>
         </div>
-        <div className="mx-auto grid w-full max-w-6xl grid-cols-[repeat(auto-fill,minmax(min(100%,22rem),1fr))] gap-6 p-4">
+        <div className="mx-auto grid w-full max-w-6xl grid-cols-[repeat(auto-fill,minmax(min(100%,22rem),1fr))] gap-6 p-5">
           {news?.map((newsItem) => (
             <NewsCard key={newsItem.id ?? newsItem.slug} newsItem={newsItem} />
           ))}
+        </div>
+        <div className="flex justify-center items-center flex-col gap-10 py-10">
+          <Image
+            width={500}
+            height={350}
+            src={glassCryptoCoins}
+            alt="Bitcoin, Ethereum and Solana coins"
+          />
+          <div className="flex gap-10 justify-center items-center text-(--text-secondary)">
+            <p>By ehsantmax</p>
+            <Link
+              href="https://github.com/ehsantmax/Cryptoshark"
+              className="no-underline hover:underline text-(--text-secondary) flex gap-1.5 justify-center items-center"
+            >
+              github
+              <GithubIcon />
+            </Link>
+          </div>
         </div>
       </section>
     </>
