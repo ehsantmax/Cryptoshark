@@ -13,8 +13,9 @@ const setting = createSlice({
         setTheme: (state, { payload }) => {
             state.theme.status = payload
         },
+        hydrateSettings: (state, action) => ({ ...state, ...action.payload }),
     }
 })
 
-export const { setTheme } = setting.actions
+export const { setTheme, hydrateSettings } = setting.actions
 export default setting.reducer

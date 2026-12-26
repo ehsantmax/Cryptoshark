@@ -1,8 +1,25 @@
 "use client";
 
 import { Provider } from "react-redux";
-import { store } from "@/redux/store";
+import { makeStore } from "@/redux/store";
+import { hydrateSettings } from "@/redux/store/settingSlice";
+import { getData } from "@/utils/localStorage";
+import { useState, useEffect } from "react";
 
 export default function Providers({ children }) {
-  return <Provider store={store}>{children}</Provider>;
+  const [store] = useState(makeStore);
+  const [serverState] = useState(() => store.getState()); // قبل از خواندن localStorage
+
+  useEffect(() => {
+    const savedSettings = getData();
+    if (savedSettings) {
+      store.dispatch(hydrateSettings(savedSettings));
+    }
+  }, [store]);
+
+  return (
+    <Provider store={store} serverState={serverState}>
+      {children}
+    </Provider>
+  );
 }

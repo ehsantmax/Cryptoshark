@@ -1,23 +1,20 @@
 import { configureStore, createListenerMiddleware } from "@reduxjs/toolkit";
-import setting, { settingState, setTheme } from "@/redux/store/settingSlice";
-import { getData, setData } from "@/utils/localStorage";
+import settingReducer, { setTheme } from "@/redux/store/settingSlice";
+import { setData } from "@/utils/localStorage";
 
-const listenerMiddleware = createListenerMiddleware();
+export const makeStore = () => {
+    const listenerMiddleware = createListenerMiddleware();
 
-listenerMiddleware.startListening({
-    matcher: setTheme,
-    effect: (_, listenerApi) => {
-        const setting = listenerApi.getState().setting;
-        setData(setting);
-    }
-})
+    listenerMiddleware.startListening({
+        actionCreator: setTheme,
+        effect: (action, listenerApi) => {
+            setData(listenerApi.getState().setting);
+        },
+    });
 
-const preloadedState = typeof window !== "undefined" ? { setting: { ...settingState, ...getData() } } : undefined;
-
-export const store = configureStore({
-    reducer: {
-        setting,
-    },
-    preloadedState,
-    middleware: (defaultMiddleware) => defaultMiddleware().prepend(listenerMiddleware.middleware)
-})
+    return configureStore({
+        reducer: { setting: settingReducer },
+        middleware: (getDefaultMiddleware) =>
+            getDefaultMiddleware().prepend(listenerMiddleware.middleware),
+    });
+};
